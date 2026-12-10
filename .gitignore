@@ -1,0 +1,24 @@
+﻿# Private verification files and search engine tokens
+google*.html
+yandex*.html
+
+# SEO & Server crawler files
+robots.txt
+sitemap.xml
+
+# Test scripts and temporary data
+test*.php
+form_rate_*.json
+*.log
+
+# Environment and keys
+.env
+*.key
+*.pem
+
+# Archives and OS artifacts
+*.zip
+*.tar.gz
+.DS_Store
+Thumbs.db
+desktop.ini
